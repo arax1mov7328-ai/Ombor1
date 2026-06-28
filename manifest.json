@@ -1,0 +1,13 @@
+{
+  "name": "Ombor Yordamchisi",
+  "short_name": "Ombor",
+  "description": "Ovozli omborxona ro'yxati — Excel eksport",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f0f1a",
+  "theme_color": "#1a1a2e",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
